@@ -41,3 +41,11 @@ build/
 uploads/
 *.log
 *.pid
+
+### Local only (do not commit) ###
+release/
+.pnpm-store/
+.tmp-dsh-profile-test/
+.tmp_verify_taskdoc.txt
+*.docx
+*.pdf
